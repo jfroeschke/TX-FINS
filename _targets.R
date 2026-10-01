@@ -49,13 +49,21 @@
 
 library(targets)
 
-#source("R/map_functions.R")
-
+source("R/map_functions.R")
+source("R/data_functions.R")
 list(
   
   tar_target(
     project_name,
     "TX-FINS"
+  ),
+  tar_target(
+    survey_data,
+    read_data_surveys()
+  ),
+  tar_target(
+    today,
+    Sys.Date()
   )
   
 )

@@ -414,6 +414,23 @@ Generate spatial predictions through time.
 
 ---
 
+# Reproducibility
+
+TX-FINS uses:
+
+- Git for version control
+- renv for package management
+- targets for workflow orchestration
+
+A future analyst should be able to:
+
+1. Clone the repository
+2. Run renv::restore()
+3. Run tar_make()
+4. Recreate all project outputs
+
+without manual recreation of the computing environment.
+
 ## Workflow
 
 ```text

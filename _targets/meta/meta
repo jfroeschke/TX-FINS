@@ -1,2 +1,6 @@
 name|type|data|command|depend|seed|path|time|size|bytes|format|repository|iteration|parent|children|seconds|warnings|error
 project_name|stem|35e0ed3329b4ec8e|772e83a011d44a8a|2c530c1562a7fbd1|-1853270871||t20720.8569119847s|s60b|60|rds|local|vector|||0||
+today|stem|d4efeb87f8566305|5fd9eb50356118d7|2c530c1562a7fbd1|-1005696092||t20727.7387965282s|s81b|81|rds|local|vector|||0||
+read_data_surveys|function|ab493a9fce1196c6
+make_study_map|function|ca6f0a10edbeacd7
+survey_data|stem|4f9626c07522a485|f38309cd9c416626|82fb80b32c74f933|-903631571||t20727.7593392152s|s2564234b|2564234|rds|local|vector|||0.42||

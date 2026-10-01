@@ -801,6 +801,23 @@ workflow.</p>
 <p>Generate spatial predictions through time.</p>
 <hr />
 </div>
+</div>
+<div id="reproducibility" class="section level1">
+<h1>Reproducibility</h1>
+<p>TX-FINS uses:</p>
+<ul>
+<li>Git for version control</li>
+<li>renv for package management</li>
+<li>targets for workflow orchestration</li>
+</ul>
+<p>A future analyst should be able to:</p>
+<ol style="list-style-type: decimal">
+<li>Clone the repository</li>
+<li>Run renv::restore()</li>
+<li>Run tar_make()</li>
+<li>Recreate all project outputs</li>
+</ol>
+<p>without manual recreation of the computing environment.</p>
 <div id="workflow-2" class="section level2">
 <h2>Workflow</h2>
 <pre class="text"><code>Fitted Model
